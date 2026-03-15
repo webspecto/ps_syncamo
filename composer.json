@@ -1,0 +1,7 @@
+{
+    "require": {
+        "php": ">=8.0",
+        "symfony/dependency-injection": "^4.4",
+        "amocrm/amocrm-api-library": "^1.15"
+    }
+}

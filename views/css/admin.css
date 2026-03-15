@@ -1,0 +1,46 @@
+.integration-info p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.integration-info p b {
+    font-weight: 600;
+}
+
+.integration-info .external-url {
+    display: flex;
+    gap: 6px;
+    margin: 8px 0;
+}
+
+.integration-info .btn-outline-secondary,
+.integration-info .btn-default {
+    color: #ffffff !important;
+    font-size: 14px;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.integration-info .btn-outline-secondary {
+    background-color: #6c868e;
+}
+
+.integration-info .btn-outline-secondary:hover {
+    background-color: #363a41;
+}
+
+.integration-info .btn-default {
+    background-color: #25b9d7;
+    border-color: #25b9d7;
+    margin-top: 8px;
+}
+
+.integration-info .btn-outline-secondary:focus,
+.integration-info .btn-default:focus {
+    outline: unset;
+    box-shadow: none;
+}
+
+.bootstrap .form-group .form-control,
+.bootstrap .fixed-width-lg {
+    width: 100% !important;
+}
